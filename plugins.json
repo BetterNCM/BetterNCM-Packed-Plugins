@@ -783,6 +783,22 @@
         "file-url": "plugins/LyricsIsland-1.0.1.plugin"
     },
     {
+        "name": "MD3E Expressive Glass",
+        "author": "nicochanyo",
+        "version": "1.0.0-pre-release",
+        "description": "適用於網易雲音樂 v3 的毛玻璃與 Material 3 風格主題，提供動態極光與專輯背景、逐字歌詞、動態取色及自訂外觀控制面板。",
+        "betterncm_version": ">=1.0.0",
+        "preview": "previews/md3e-glass-theme.jpg",
+        "type": "theme",
+        "ncm3-compatible": true,
+        "slug": "md3e-glass-theme",
+        "update_time": 1796177421,
+        "publish_time": 1796177421,
+        "repo": "nicochanyo/betterncm-md3e-glass-theme",
+        "file": "md3e-glass-theme-1.0.0-pre-release.plugin",
+        "file-url": "plugins/md3e-glass-theme-1.0.0-pre-release.plugin"
+    },
+    {
         "name": "MHY NotRelease",
         "author": "etherfun",
         "version": "1.3.5",
