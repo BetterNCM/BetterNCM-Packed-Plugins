@@ -105,7 +105,7 @@
         "update_time": 1795572130,
         "publish_time": 1795572130,
         "repo": "Cellophane233/AppleNowPlaying",
-        "stars": 14,
+        "stars": 15,
         "file": "AppleNowPlaying-0.5.67.plugin",
         "file-url": "plugins/AppleNowPlaying-0.5.67.plugin"
     },
@@ -252,7 +252,7 @@
         "update_time": 1795735908,
         "publish_time": 1794043599,
         "repo": "xiaoming6680/NCM-BetterMV",
-        "stars": 17,
+        "stars": 18,
         "require_restart": true,
         "file": "ncm-better-mv-1.1.0.plugin",
         "file-url": "plugins/ncm-better-mv-1.1.0.plugin"
@@ -322,6 +322,7 @@
         "update_time": 1793548245,
         "publish_time": 1787983208,
         "repo": "Mascot-N/deepseek-trans-netease",
+        "stars": 1,
         "file": "DSTrans-0.7.2.plugin",
         "file-url": "plugins/DSTrans-0.7.2.plugin"
     },
@@ -544,7 +545,7 @@
         "update_time": 1791726573,
         "publish_time": 1759587316,
         "repo": "apoint123/inflink-rs",
-        "stars": 190,
+        "stars": 191,
         "native": true,
         "file": "InfLinkrs-3.4.0.plugin",
         "file-url": "plugins/InfLinkrs-3.4.0.plugin"
@@ -785,19 +786,19 @@
     {
         "name": "MD3E Expressive Glass",
         "author": "nicochanyo",
-        "version": "1.0.0-pre-release",
+        "version": "1.0.12",
         "description": "適用於網易雲音樂 v3 的毛玻璃與 Material 3 風格主題，提供動態極光與專輯背景、逐字歌詞、動態取色及自訂外觀控制面板。",
         "betterncm_version": ">=1.0.0",
         "preview": "previews/md3e-glass-theme.jpg",
         "type": "theme",
         "ncm3-compatible": true,
         "slug": "md3e-glass-theme",
-        "update_time": 1796177421,
+        "update_time": 1796746666,
         "publish_time": 1796177421,
         "repo": "nicochanyo/betterncm-md3e-glass-theme",
-        "stars": 2,
-        "file": "md3e-glass-theme-1.0.0-pre-release.plugin",
-        "file-url": "plugins/md3e-glass-theme-1.0.0-pre-release.plugin"
+        "stars": 3,
+        "file": "md3e-glass-theme-1.0.12.plugin",
+        "file-url": "plugins/md3e-glass-theme-1.0.12.plugin"
     },
     {
         "name": "MHY NotRelease",
