@@ -95,19 +95,19 @@
     {
         "name": "AppleNowPlaying",
         "author": "cello",
-        "version": "0.5.67",
+        "version": "0.5.70",
         "description": "Apple Music 风格的沉浸播放页，含高级歌词、流体与律动、字体和宿主队列管理。首次解析封面保存目录时会用隐藏 PowerShell 查询 Windows「图片」目录。查询 QQ 歌词会向腾讯发送曲名、艺人和可用的专辑名。查询 AMLL 歌词会向社区镜像发送歌曲 ID。",
         "betterncm_version": ">=1.0.0",
         "preview": "previews/AppleNowPlaying.webp",
         "type": "extension",
         "ncm3-compatible": true,
         "slug": "AppleNowPlaying",
-        "update_time": 1795572130,
+        "update_time": 1796832021,
         "publish_time": 1795572130,
         "repo": "Cellophane233/AppleNowPlaying",
         "stars": 15,
-        "file": "AppleNowPlaying-0.5.67.plugin",
-        "file-url": "plugins/AppleNowPlaying-0.5.67.plugin"
+        "file": "AppleNowPlaying-0.5.70.plugin",
+        "file-url": "plugins/AppleNowPlaying-0.5.70.plugin"
     },
     {
         "name": "Ark Theme",
@@ -252,7 +252,7 @@
         "update_time": 1795735908,
         "publish_time": 1794043599,
         "repo": "xiaoming6680/NCM-BetterMV",
-        "stars": 18,
+        "stars": 19,
         "require_restart": true,
         "file": "ncm-better-mv-1.1.0.plugin",
         "file-url": "plugins/ncm-better-mv-1.1.0.plugin"
@@ -545,7 +545,7 @@
         "update_time": 1791726573,
         "publish_time": 1759587316,
         "repo": "apoint123/inflink-rs",
-        "stars": 191,
+        "stars": 192,
         "native": true,
         "file": "InfLinkrs-3.4.0.plugin",
         "file-url": "plugins/InfLinkrs-3.4.0.plugin"
