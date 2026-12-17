@@ -242,20 +242,20 @@
     {
         "name": "BetterMV",
         "author": "XIAOMING6680",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "description": "为正在播放的歌曲实时生成 3D MV：以封面构建场景，按歌曲结构剪辑镜头，按曲风自动选择风格。",
         "betterncm_version": ">=1.3.4",
         "preview": "previews/ncm-better-mv.webp",
         "type": "extension",
         "ncm3-compatible": true,
         "slug": "ncm-better-mv",
-        "update_time": 1795735908,
+        "update_time": 1797446491,
         "publish_time": 1794043599,
         "repo": "xiaoming6680/NCM-BetterMV",
         "stars": 20,
         "require_restart": true,
-        "file": "ncm-better-mv-1.1.0.plugin",
-        "file-url": "plugins/ncm-better-mv-1.1.0.plugin"
+        "file": "ncm-better-mv-1.2.0.plugin",
+        "file-url": "plugins/ncm-better-mv-1.2.0.plugin"
     },
     {
         "name": "CppLyrics ⚠ 开发中 ⚠",
@@ -338,7 +338,7 @@
         "update_time": 1720722045,
         "publish_time": 1703317509,
         "repo": "BetterNCM/DowngradeOK",
-        "stars": 21,
+        "stars": 22,
         "file": "DowngradeOK-0.0.5.plugin",
         "file-url": "plugins/DowngradeOK-0.0.5.plugin"
     },
@@ -425,6 +425,22 @@
         "stars": 1,
         "file": "FluentProgressBar-Optimized-1.0.5.plugin",
         "file-url": "plugins/FluentProgressBar-Optimized-1.0.5.plugin"
+    },
+    {
+        "name": "FrontendPlay3",
+        "author": "FFlollipop",
+        "version": "1.0",
+        "description": "A vibecoding project (user + AI coding assistant). Frontend playback layer for NCM 3.x: Web Audio graph with a pluggable DSP rack, Worker-based .ncm decryption, stall self-healing watchdog, and an optional native mirror that restores desktop lyrics. Based on LibFrontendPlay (2.x) by MicroBlock. GPL-3.0.",
+        "betterncm_version": ">=1.0.0",
+        "preview": "previews/FrontendPlay3.jpg",
+        "type": "extension",
+        "ncm3-compatible": true,
+        "slug": "FrontendPlay3",
+        "update_time": 1797525253,
+        "publish_time": 1797525253,
+        "repo": "FFlollipop/FrontendPlay3",
+        "file": "FrontendPlay3-1.0.plugin",
+        "file-url": "plugins/FrontendPlay3-1.0.plugin"
     },
     {
         "name": "JapaneseFonts",
@@ -528,7 +544,7 @@
         "update_time": 1755559118,
         "publish_time": 1673372080,
         "repo": "BetterNCM/InfinityLink",
-        "stars": 64,
+        "stars": 62,
         "native": true,
         "file": "InfLink-1.1.1.plugin",
         "file-url": "plugins/InfLink-1.1.1.plugin"
@@ -545,7 +561,7 @@
         "update_time": 1791726573,
         "publish_time": 1759587316,
         "repo": "apoint123/inflink-rs",
-        "stars": 196,
+        "stars": 197,
         "native": true,
         "file": "InfLinkrs-3.4.0.plugin",
         "file-url": "plugins/InfLinkrs-3.4.0.plugin"
@@ -796,7 +812,7 @@
         "update_time": 1796746666,
         "publish_time": 1796177421,
         "repo": "nicochanyo/betterncm-md3e-glass-theme",
-        "stars": 3,
+        "stars": 5,
         "file": "md3e-glass-theme-1.0.12.plugin",
         "file-url": "plugins/md3e-glass-theme-1.0.12.plugin"
     },
@@ -884,19 +900,19 @@
     {
         "name": "MiniLyrics",
         "author": "shoebillback",
-        "version": "0.9.11",
+        "version": "0.9.29",
         "description": "网易云音乐的 Windows 桌面歌词小窗，支持逐字歌词、翻译、播放控制、置顶、鼠标穿透和封面动态背景。",
         "betterncm_version": ">=1.0.0",
         "preview": "previews/MiniLyrics.png",
         "type": "extension",
         "ncm3-compatible": true,
         "slug": "MiniLyrics",
-        "update_time": 1796091098,
+        "update_time": 1797503290,
         "publish_time": 1794449593,
         "repo": "shoebillback/MiniLyrics",
         "stars": 3,
-        "file": "MiniLyrics-0.9.11.plugin",
-        "file-url": "plugins/MiniLyrics-0.9.11.plugin"
+        "file": "MiniLyrics-0.9.29.plugin",
+        "file-url": "plugins/MiniLyrics-0.9.29.plugin"
     },
     {
         "name": "MoTheme",
@@ -933,6 +949,25 @@
         "publish_time": 1670425948,
         "file": "MoreHooks-0.1.0.plugin",
         "file-url": "plugins/MoreHooks-0.1.0.plugin"
+    },
+    {
+        "name": "NCMParametricEQ",
+        "author": "FFlollipop",
+        "version": "1.0",
+        "description": "A vibecoding project (user + AI coding assistant). Pro-Q style parametric EQ: AudioWorklet DSP engine, vertical output meters + true-peak limiter, dedicated 16k-point spectrum, A/B and AutoEQ-compatible presets. Requires the FrontendPlay3 Web Audio graph.",
+        "requirements": [
+            "FrontendPlay3"
+        ],
+        "betterncm_version": ">=1.0.0",
+        "preview": "previews/NCMParametricEQ.jpg",
+        "type": "extension",
+        "ncm3-compatible": true,
+        "slug": "NCMParametricEQ",
+        "update_time": 1797525266,
+        "publish_time": 1797525266,
+        "repo": "FFlollipop/NCMParametricEQ",
+        "file": "NCMParametricEQ-1.0.plugin",
+        "file-url": "plugins/NCMParametricEQ-1.0.plugin"
     },
     {
         "name": "OBS 直播套件",
@@ -1087,7 +1122,7 @@
         "update_time": 1683655996,
         "publish_time": 1670682028,
         "repo": "solstice23/refined-now-playing-netease",
-        "stars": 447,
+        "stars": 446,
         "file": "RefinedNowPlaying-2.19.5.plugin",
         "file-url": "plugins/RefinedNowPlaying-2.19.5.plugin"
     },
