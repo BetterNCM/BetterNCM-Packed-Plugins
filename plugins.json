@@ -105,7 +105,7 @@
         "update_time": 1797285608,
         "publish_time": 1795572130,
         "repo": "Cellophane233/AppleNowPlaying",
-        "stars": 16,
+        "stars": 17,
         "file": "AppleNowPlaying-0.6.0.plugin",
         "file-url": "plugins/AppleNowPlaying-0.6.0.plugin"
     },
@@ -552,19 +552,19 @@
     {
         "name": "InfLink-rs",
         "author": "apoint123",
-        "version": "3.4.0",
+        "version": "3.4.1",
         "description": "SMTC 支持，使用 Rust 实现",
         "betterncm_version": ">=1.0.0",
         "preview": "previews/InfLinkrs.png",
         "ncm3-compatible": true,
         "slug": "InfLinkrs",
-        "update_time": 1791726573,
+        "update_time": 1797605609,
         "publish_time": 1759587316,
         "repo": "apoint123/inflink-rs",
         "stars": 197,
         "native": true,
-        "file": "InfLinkrs-3.4.0.plugin",
-        "file-url": "plugins/InfLinkrs-3.4.0.plugin"
+        "file": "InfLinkrs-3.4.1.plugin",
+        "file-url": "plugins/InfLinkrs-3.4.1.plugin"
     },
     {
         "name": "LibEAPIRequest",
@@ -853,7 +853,7 @@
         "update_time": 1684719915,
         "publish_time": 1671567641,
         "repo": "solstice23/material-you-theme-netease",
-        "stars": 122,
+        "stars": 123,
         "file": "MaterialYouTheme-2.9.0.plugin",
         "file-url": "plugins/MaterialYouTheme-2.9.0.plugin"
     },
