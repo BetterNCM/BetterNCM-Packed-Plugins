@@ -252,7 +252,7 @@
         "update_time": 1797446491,
         "publish_time": 1794043599,
         "repo": "xiaoming6680/NCM-BetterMV",
-        "stars": 21,
+        "stars": 22,
         "require_restart": true,
         "file": "ncm-better-mv-1.2.0.plugin",
         "file-url": "plugins/ncm-better-mv-1.2.0.plugin"
@@ -561,7 +561,7 @@
         "update_time": 1797605609,
         "publish_time": 1759587316,
         "repo": "apoint123/inflink-rs",
-        "stars": 197,
+        "stars": 199,
         "native": true,
         "file": "InfLinkrs-3.4.1.plugin",
         "file-url": "plugins/InfLinkrs-3.4.1.plugin"
@@ -991,6 +991,23 @@
         "file-url": "plugins/OBSPlaybackSuite-1.4.1.plugin"
     },
     {
+        "name": "OriginalCoverDL",
+        "author": "SmallM1NG",
+        "version": "0.1.0",
+        "description": "自定义下载普通曲目以及播客曲目时内嵌的封面尺寸。",
+        "betterncm_version": ">=1.0.0",
+        "preview": "previews/OriginalCoverDL.jpg",
+        "type": "extension",
+        "ncm3-compatible": true,
+        "slug": "OriginalCoverDL",
+        "update_time": 1798078325,
+        "publish_time": 1798078325,
+        "repo": "SmallM1NG/OriginalCoverDL",
+        "stars": 1,
+        "file": "OriginalCoverDL-0.1.0.plugin",
+        "file-url": "plugins/OriginalCoverDL-0.1.0.plugin"
+    },
+    {
         "name": "PiPWindow",
         "author": "Lukoning",
         "version": "0.6.2",
@@ -1122,7 +1139,7 @@
         "update_time": 1683655996,
         "publish_time": 1670682028,
         "repo": "solstice23/refined-now-playing-netease",
-        "stars": 446,
+        "stars": 445,
         "file": "RefinedNowPlaying-2.19.5.plugin",
         "file-url": "plugins/RefinedNowPlaying-2.19.5.plugin"
     },
