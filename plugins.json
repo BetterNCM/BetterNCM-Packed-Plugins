@@ -812,7 +812,7 @@
         "update_time": 1796746666,
         "publish_time": 1796177421,
         "repo": "nicochanyo/betterncm-md3e-glass-theme",
-        "stars": 5,
+        "stars": 6,
         "file": "md3e-glass-theme-1.0.12.plugin",
         "file-url": "plugins/md3e-glass-theme-1.0.12.plugin"
     },
@@ -910,7 +910,7 @@
         "update_time": 1797503290,
         "publish_time": 1794449593,
         "repo": "shoebillback/MiniLyrics",
-        "stars": 3,
+        "stars": 4,
         "file": "MiniLyrics-0.9.29.plugin",
         "file-url": "plugins/MiniLyrics-0.9.29.plugin"
     },
@@ -1463,7 +1463,7 @@
         "update_time": 1683189838,
         "publish_time": 1673622993,
         "repo": "mo-jinran/Taskbar-Lyrics",
-        "stars": 155,
+        "stars": 154,
         "file": "Taskbar-Lyrics-1.6.3.plugin",
         "file-url": "plugins/Taskbar-Lyrics-1.6.3.plugin"
     },
@@ -1772,6 +1772,22 @@
         "file-url": "plugins/ncm-yotiman-0.1.9.plugin"
     },
     {
+        "name": "天际屏桌面歌词",
+        "author": "lemonno2333",
+        "version": "0.1.1",
+        "description": "把桌面歌词换成小米 YU7 天际屏样式：宿主是独立悬浮窗，插件只负责把歌词与播放进度喂给它。",
+        "betterncm_version": ">=1.0.0",
+        "preview": "previews/skyline-lyric.jpg",
+        "type": "extension",
+        "ncm3-compatible": true,
+        "slug": "skyline-lyric",
+        "update_time": 1798215811,
+        "publish_time": 1798215811,
+        "repo": "lemonno2333/skyline-lyric",
+        "file": "skyline-lyric-0.1.1.plugin",
+        "file-url": "plugins/skyline-lyric-0.1.1.plugin"
+    },
+    {
         "name": "yySync-NCM",
         "author": "Yanxxxi",
         "version": "0.2.4",
@@ -1787,7 +1803,7 @@
         "update_time": 1791415766,
         "publish_time": 1791415766,
         "repo": "Yanxxxi/yySync-NCM",
-        "stars": 8,
+        "stars": 9,
         "native": true,
         "require_restart": true,
         "file": "yySyncNCM-0.2.4.plugin",
