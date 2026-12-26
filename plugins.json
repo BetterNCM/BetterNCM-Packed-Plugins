@@ -951,6 +951,24 @@
         "file-url": "plugins/MoreHooks-0.1.0.plugin"
     },
     {
+        "name": "NCM Tweaks",
+        "author": "eepytofu",
+        "version": "0.4.3",
+        "description": "含原生进程补丁：修复歌词延迟、降低开销、优化缓存库(WAL)、拦截遥测推广与 P2P",
+        "betterncm_version": ">=1.3.4",
+        "preview": "previews/ncm-tweaks.webp",
+        "type": "extension",
+        "ncm3-compatible": true,
+        "slug": "ncm-tweaks",
+        "update_time": 1798251102,
+        "publish_time": 1798251102,
+        "repo": "eepytofu/ncm-tweaks",
+        "native": true,
+        "require_restart": true,
+        "file": "ncm-tweaks-0.4.3.plugin",
+        "file-url": "plugins/ncm-tweaks-0.4.3.plugin"
+    },
+    {
         "name": "NCMParametricEQ",
         "author": "FFlollipop",
         "version": "1.01",
@@ -1463,7 +1481,7 @@
         "update_time": 1683189838,
         "publish_time": 1673622993,
         "repo": "mo-jinran/Taskbar-Lyrics",
-        "stars": 154,
+        "stars": 155,
         "file": "Taskbar-Lyrics-1.6.3.plugin",
         "file-url": "plugins/Taskbar-Lyrics-1.6.3.plugin"
     },
