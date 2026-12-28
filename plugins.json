@@ -242,20 +242,20 @@
     {
         "name": "BetterMV",
         "author": "XIAOMING6680",
-        "version": "1.2.1",
+        "version": "1.2.2",
         "description": "为正在播放的歌曲实时生成 3D MV：以封面构建场景，按歌曲结构剪辑镜头，按曲风自动选择风格。",
         "betterncm_version": ">=1.3.4",
         "preview": "previews/ncm-better-mv.webp",
         "type": "extension",
         "ncm3-compatible": true,
         "slug": "ncm-better-mv",
-        "update_time": 1798031674,
+        "update_time": 1798359626,
         "publish_time": 1794043599,
         "repo": "xiaoming6680/NCM-BetterMV",
         "stars": 22,
         "require_restart": true,
-        "file": "ncm-better-mv-1.2.1.plugin",
-        "file-url": "plugins/ncm-better-mv-1.2.1.plugin"
+        "file": "ncm-better-mv-1.2.2.plugin",
+        "file-url": "plugins/ncm-better-mv-1.2.2.plugin"
     },
     {
         "name": "CppLyrics ⚠ 开发中 ⚠",
@@ -561,7 +561,7 @@
         "update_time": 1797605609,
         "publish_time": 1759587316,
         "repo": "apoint123/inflink-rs",
-        "stars": 199,
+        "stars": 200,
         "native": true,
         "file": "InfLinkrs-3.4.1.plugin",
         "file-url": "plugins/InfLinkrs-3.4.1.plugin"
@@ -812,7 +812,7 @@
         "update_time": 1796746666,
         "publish_time": 1796177421,
         "repo": "nicochanyo/betterncm-md3e-glass-theme",
-        "stars": 6,
+        "stars": 7,
         "file": "md3e-glass-theme-1.0.12.plugin",
         "file-url": "plugins/md3e-glass-theme-1.0.12.plugin"
     },
@@ -963,6 +963,7 @@
         "update_time": 1798251102,
         "publish_time": 1798251102,
         "repo": "eepytofu/ncm-tweaks",
+        "stars": 2,
         "native": true,
         "require_restart": true,
         "file": "ncm-tweaks-0.4.3.plugin",
@@ -1205,7 +1206,7 @@
         "update_time": 1783960466,
         "publish_time": 1777131994,
         "repo": "SUlTlUS/refined-now-playing-netease-next",
-        "stars": 51,
+        "stars": 52,
         "file": "RefinedNowPlayingNext-3.0.2.plugin",
         "file-url": "plugins/RefinedNowPlayingNext-3.0.2.plugin"
     },
@@ -1802,6 +1803,7 @@
         "update_time": 1798215811,
         "publish_time": 1798215811,
         "repo": "lemonno2333/skyline-lyric",
+        "stars": 1,
         "file": "skyline-lyric-0.1.1.plugin",
         "file-url": "plugins/skyline-lyric-0.1.1.plugin"
     },
@@ -1821,7 +1823,7 @@
         "update_time": 1791415766,
         "publish_time": 1791415766,
         "repo": "Yanxxxi/yySync-NCM",
-        "stars": 9,
+        "stars": 10,
         "native": true,
         "require_restart": true,
         "file": "yySyncNCM-0.2.4.plugin",
