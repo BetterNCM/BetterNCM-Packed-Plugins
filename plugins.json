@@ -709,6 +709,25 @@
         "file-url": "plugins/LogCleaner-0.0.7.plugin"
     },
     {
+        "name": "LyricAligner",
+        "author": "MiHN",
+        "version": "0.3.0",
+        "description": "为无逐字歌词的在线和本地歌曲生成逐字时间轴（自带前端音素预测，支持 AMLL TTML 歌词库、本地 HubertFA / 人声分离与自定义优先级）",
+        "requirements": [
+            "ncm-tweaks"
+        ],
+        "betterncm_version": ">=1.0.0",
+        "preview": "previews/lyric-aligner.webp",
+        "type": "extension",
+        "ncm3-compatible": true,
+        "slug": "lyric-aligner",
+        "update_time": 1798683750,
+        "publish_time": 1798683750,
+        "repo": "SUlTlUS/LyricAligner",
+        "file": "lyric-aligner-0.3.0.plugin",
+        "file-url": "plugins/lyric-aligner-0.3.0.plugin"
+    },
+    {
         "name": "LyricBar",
         "author": "solstice23",
         "version": "0.3.6",
@@ -802,19 +821,19 @@
     {
         "name": "MD3E Expressive Glass",
         "author": "nicochanyo",
-        "version": "1.0.12",
+        "version": "1.0.13",
         "description": "適用於網易雲音樂 v3 的毛玻璃與 Material 3 風格主題，提供動態極光與專輯背景、逐字歌詞、動態取色及自訂外觀控制面板。",
         "betterncm_version": ">=1.0.0",
         "preview": "previews/md3e-glass-theme.jpg",
         "type": "theme",
         "ncm3-compatible": true,
         "slug": "md3e-glass-theme",
-        "update_time": 1796746666,
+        "update_time": 1798645825,
         "publish_time": 1796177421,
         "repo": "nicochanyo/betterncm-md3e-glass-theme",
         "stars": 7,
-        "file": "md3e-glass-theme-1.0.12.plugin",
-        "file-url": "plugins/md3e-glass-theme-1.0.12.plugin"
+        "file": "md3e-glass-theme-1.0.13.plugin",
+        "file-url": "plugins/md3e-glass-theme-1.0.13.plugin"
     },
     {
         "name": "MHY NotRelease",
@@ -963,7 +982,7 @@
         "update_time": 1798597306,
         "publish_time": 1798251102,
         "repo": "eepytofu/ncm-tweaks",
-        "stars": 2,
+        "stars": 3,
         "native": true,
         "require_restart": true,
         "file": "ncm-tweaks-0.4.4.plugin",
@@ -1189,13 +1208,14 @@
     {
         "name": "RefinedNowPlayingNext",
         "author": "MiHN,solstice23",
-        "version": "3.1.5",
+        "version": "3.1.6",
         "description": "重新设计的正在播放页面和歌词适配全新网易云音乐",
         "requirements": [],
         "betterncm_version": ">=1.0.0",
         "preview": "previews/RefinedNowPlayingNext.webp",
         "author_links": [
-            "https://github.com/SUlTlUS"
+            "https://github.com/SUlTlUS",
+            "https://github.com/solstice23/refined-now-playing-netease"
         ],
         "type": "extension",
         "incompatible": [
@@ -1203,12 +1223,12 @@
         ],
         "ncm3-compatible": true,
         "slug": "RefinedNowPlayingNext",
-        "update_time": 1798589427,
+        "update_time": 1798645833,
         "publish_time": 1777131994,
         "repo": "SUlTlUS/refined-now-playing-netease-next",
         "stars": 52,
-        "file": "RefinedNowPlayingNext-3.1.5.plugin",
-        "file-url": "plugins/RefinedNowPlayingNext-3.1.5.plugin"
+        "file": "RefinedNowPlayingNext-3.1.6.plugin",
+        "file-url": "plugins/RefinedNowPlayingNext-3.1.6.plugin"
     },
     {
         "name": "纯净分享链接",
