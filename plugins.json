@@ -972,21 +972,21 @@
     {
         "name": "NCM Tweaks",
         "author": "eepytofu",
-        "version": "0.4.4",
+        "version": "0.4.5",
         "description": "含原生进程补丁：修复歌词延迟、降低开销、优化数据库(WAL)、拦截遥测推广与 P2P",
         "betterncm_version": ">=1.3.4",
         "preview": "previews/ncm-tweaks.webp",
         "type": "extension",
         "ncm3-compatible": true,
         "slug": "ncm-tweaks",
-        "update_time": 1798597306,
+        "update_time": 1798683260,
         "publish_time": 1798251102,
         "repo": "eepytofu/ncm-tweaks",
         "stars": 3,
         "native": true,
         "require_restart": true,
-        "file": "ncm-tweaks-0.4.4.plugin",
-        "file-url": "plugins/ncm-tweaks-0.4.4.plugin"
+        "file": "ncm-tweaks-0.4.5.plugin",
+        "file-url": "plugins/ncm-tweaks-0.4.5.plugin"
     },
     {
         "name": "NCMParametricEQ",
