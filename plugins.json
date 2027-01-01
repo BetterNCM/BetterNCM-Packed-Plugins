@@ -561,7 +561,7 @@
         "update_time": 1797605609,
         "publish_time": 1759587316,
         "repo": "apoint123/inflink-rs",
-        "stars": 200,
+        "stars": 201,
         "native": true,
         "file": "InfLinkrs-3.4.1.plugin",
         "file-url": "plugins/InfLinkrs-3.4.1.plugin"
@@ -724,6 +724,7 @@
         "update_time": 1798683750,
         "publish_time": 1798683750,
         "repo": "SUlTlUS/LyricAligner",
+        "stars": 1,
         "file": "lyric-aligner-0.3.0.plugin",
         "file-url": "plugins/lyric-aligner-0.3.0.plugin"
     },
@@ -892,7 +893,7 @@
         "update_time": 1795476626,
         "publish_time": 1788886429,
         "repo": "long45343/material-you-theme-NCMv3",
-        "stars": 7,
+        "stars": 8,
         "file": "material-u-theme-ncmv3-v1.0.8.plugin",
         "file-url": "plugins/material-u-theme-ncmv3-v1.0.8.plugin"
     },
@@ -929,7 +930,7 @@
         "update_time": 1797503290,
         "publish_time": 1794449593,
         "repo": "shoebillback/MiniLyrics",
-        "stars": 4,
+        "stars": 5,
         "file": "MiniLyrics-0.9.29.plugin",
         "file-url": "plugins/MiniLyrics-0.9.29.plugin"
     },
@@ -972,21 +973,21 @@
     {
         "name": "NCM Tweaks",
         "author": "eepytofu",
-        "version": "0.4.5",
+        "version": "0.5.0",
         "description": "含原生进程补丁：修复歌词延迟、降低开销、优化数据库(WAL)、拦截遥测推广与 P2P",
         "betterncm_version": ">=1.3.4",
         "preview": "previews/ncm-tweaks.webp",
         "type": "extension",
         "ncm3-compatible": true,
         "slug": "ncm-tweaks",
-        "update_time": 1798683260,
+        "update_time": 1798741659,
         "publish_time": 1798251102,
         "repo": "eepytofu/ncm-tweaks",
-        "stars": 3,
+        "stars": 4,
         "native": true,
         "require_restart": true,
-        "file": "ncm-tweaks-0.4.5.plugin",
-        "file-url": "plugins/ncm-tweaks-0.4.5.plugin"
+        "file": "ncm-tweaks-0.5.0.plugin",
+        "file-url": "plugins/ncm-tweaks-0.5.0.plugin"
     },
     {
         "name": "NCMParametricEQ",
@@ -1208,7 +1209,7 @@
     {
         "name": "RefinedNowPlayingNext",
         "author": "MiHN,solstice23",
-        "version": "3.1.6",
+        "version": "3.1.7",
         "description": "重新设计的正在播放页面和歌词适配全新网易云音乐",
         "requirements": [],
         "betterncm_version": ">=1.0.0",
@@ -1223,12 +1224,12 @@
         ],
         "ncm3-compatible": true,
         "slug": "RefinedNowPlayingNext",
-        "update_time": 1798645833,
+        "update_time": 1798712271,
         "publish_time": 1777131994,
         "repo": "SUlTlUS/refined-now-playing-netease-next",
         "stars": 52,
-        "file": "RefinedNowPlayingNext-3.1.6.plugin",
-        "file-url": "plugins/RefinedNowPlayingNext-3.1.6.plugin"
+        "file": "RefinedNowPlayingNext-3.1.7.plugin",
+        "file-url": "plugins/RefinedNowPlayingNext-3.1.7.plugin"
     },
     {
         "name": "纯净分享链接",
