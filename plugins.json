@@ -95,19 +95,19 @@
     {
         "name": "AppleNowPlaying",
         "author": "cello",
-        "version": "0.6.0",
+        "version": "0.6.1",
         "description": "Apple Music 风格的沉浸播放页，含高级歌词、流体与律动、字体和宿主队列管理。首次解析封面保存目录时会用隐藏 PowerShell 查询 Windows「图片」目录。查询 QQ 歌词会向腾讯发送曲名、艺人和可用的专辑名。查询 AMLL 歌词会向社区镜像发送歌曲 ID。",
         "betterncm_version": ">=1.0.0",
         "preview": "previews/AppleNowPlaying.webp",
         "type": "extension",
         "ncm3-compatible": true,
         "slug": "AppleNowPlaying",
-        "update_time": 1797285608,
+        "update_time": 1798820747,
         "publish_time": 1795572130,
         "repo": "Cellophane233/AppleNowPlaying",
         "stars": 18,
-        "file": "AppleNowPlaying-0.6.0.plugin",
-        "file-url": "plugins/AppleNowPlaying-0.6.0.plugin"
+        "file": "AppleNowPlaying-0.6.1.plugin",
+        "file-url": "plugins/AppleNowPlaying-0.6.1.plugin"
     },
     {
         "name": "Ark Theme",
@@ -561,7 +561,7 @@
         "update_time": 1797605609,
         "publish_time": 1759587316,
         "repo": "apoint123/inflink-rs",
-        "stars": 201,
+        "stars": 202,
         "native": true,
         "file": "InfLinkrs-3.4.1.plugin",
         "file-url": "plugins/InfLinkrs-3.4.1.plugin"
@@ -711,8 +711,8 @@
     {
         "name": "LyricAligner",
         "author": "MiHN",
-        "version": "0.3.0",
-        "description": "为无逐字歌词的在线和本地歌曲生成逐字时间轴（自带前端音素预测，支持 AMLL TTML 歌词库、本地 HubertFA / 人声分离与自定义优先级）",
+        "version": "1.0.2",
+        "description": "为无逐字歌词的在线和本地歌曲生成逐字时间轴（内置端侧模型与音素预测，支持网易云 / AMLL / QQ / 酷狗自动匹配）",
         "requirements": [
             "ncm-tweaks"
         ],
@@ -721,12 +721,12 @@
         "type": "extension",
         "ncm3-compatible": true,
         "slug": "lyric-aligner",
-        "update_time": 1798683750,
+        "update_time": 1798820799,
         "publish_time": 1798683750,
         "repo": "SUlTlUS/LyricAligner",
         "stars": 1,
-        "file": "lyric-aligner-0.3.0.plugin",
-        "file-url": "plugins/lyric-aligner-0.3.0.plugin"
+        "file": "lyric-aligner-1.0.2.plugin",
+        "file-url": "plugins/lyric-aligner-1.0.2.plugin"
     },
     {
         "name": "LyricBar",
@@ -920,19 +920,19 @@
     {
         "name": "MiniLyrics",
         "author": "shoebillback",
-        "version": "0.9.29",
-        "description": "网易云音乐的 Windows 桌面歌词小窗，支持逐字歌词、翻译、播放控制、置顶、鼠标穿透和封面动态背景。",
+        "version": "1.0.0",
+        "description": "网易云音乐的 Windows 桌面歌词小窗。支持逐字歌词、翻译、封面动态背景和播放控制，可置顶、调节透明度或开启鼠标穿透。",
         "betterncm_version": ">=1.0.0",
         "preview": "previews/MiniLyrics.png",
         "type": "extension",
         "ncm3-compatible": true,
         "slug": "MiniLyrics",
-        "update_time": 1797503290,
+        "update_time": 1798820771,
         "publish_time": 1794449593,
         "repo": "shoebillback/MiniLyrics",
         "stars": 5,
-        "file": "MiniLyrics-0.9.29.plugin",
-        "file-url": "plugins/MiniLyrics-0.9.29.plugin"
+        "file": "MiniLyrics-1.0.0.plugin",
+        "file-url": "plugins/MiniLyrics-1.0.0.plugin"
     },
     {
         "name": "MoTheme",
@@ -1209,7 +1209,7 @@
     {
         "name": "RefinedNowPlayingNext",
         "author": "MiHN,solstice23",
-        "version": "3.1.7",
+        "version": "3.1.8",
         "description": "重新设计的正在播放页面和歌词适配全新网易云音乐",
         "requirements": [],
         "betterncm_version": ">=1.0.0",
@@ -1224,12 +1224,12 @@
         ],
         "ncm3-compatible": true,
         "slug": "RefinedNowPlayingNext",
-        "update_time": 1798712271,
+        "update_time": 1798820811,
         "publish_time": 1777131994,
         "repo": "SUlTlUS/refined-now-playing-netease-next",
         "stars": 52,
-        "file": "RefinedNowPlayingNext-3.1.7.plugin",
-        "file-url": "plugins/RefinedNowPlayingNext-3.1.7.plugin"
+        "file": "RefinedNowPlayingNext-3.1.8.plugin",
+        "file-url": "plugins/RefinedNowPlayingNext-3.1.8.plugin"
     },
     {
         "name": "纯净分享链接",
